@@ -10,12 +10,6 @@
     <name>Quarkus - Neo4j - Integration Tests</name>
         <description>Module that contains Neo4j related tests running with the Neo4j database</description>
 
-    <properties>
-        <neo4j.uri>bolt://localhost:60513</neo4j.uri>
-        <neo4j.username>neo4j</neo4j.username>
-        <neo4j.password>verysecret</neo4j.password>
-    </properties>
-
     <dependencies>
 
         <dependency>
@@ -36,7 +30,7 @@
         </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>
-            <artifactId>quarkus-smallrye-metrics-deployment</artifactId>
+            <artifactId>quarkus-micrometer-registry-prometheus</artifactId>
         </dependency>
 
         <!-- test dependencies -->
